@@ -1,0 +1,256 @@
+/* Google font */
+@import url("https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap");
+/* Core styles */
+* {
+  padding: 0;
+  margin: 0;
+  text-transform: capitalize;
+  box-sizing: border-box;
+  scroll-behavior: smooth;
+  font-family: "Poppins", sans-serif;
+}
+.container {
+  margin: 0 auto;
+  max-width: 1240px;
+}
+a {
+  text-decoration: none;
+}
+/* Header section styles */
+.header {
+  position: sticky;
+  top: 0;
+  left: 0;
+  right: 0;
+  padding: 20px;
+  background-color: #fff;
+}
+.header__link:hover {
+  color: gray;
+}
+.header__wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 20px;
+}
+.header__links {
+  display: flex;
+  align-items: center;
+  gap: 24px;
+}
+.header__link {
+  color: rgb(38, 50, 56);
+  font-size: 20px;
+  line-height: 25px;
+  font-weight: 500;
+}
+.header__btn {
+  padding: 10px 30px;
+  border: 1px solid black;
+  transition: all 0.3s linear;
+  border-radius: 4px;
+  background-color: white;
+}
+.header__btn:hover {
+  background-color: black;
+  color: white;
+}
+/* Home section styles */
+.home {
+  padding: 50px;
+}
+.home__wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.home__image {
+  position: absolute;
+  top: 40px;
+  right: 125px;
+}
+.home__title {
+  font-size: 50px;
+  line-height: 1.375;
+}
+.home__left {
+  position: relative;
+}
+.home__btn {
+  border: none;
+  padding: 16px 56px;
+  border-radius: 8px;
+  background-color: black;
+  color: white;
+  transition: all 0.3s linear;
+}
+.home__text {
+  font-size: 16px;
+  color: rgb(143, 149, 165);
+  margin: 15px 0;
+  font-weight: 400;
+}
+.home__btn:hover {
+  background-color: rgb(54, 54, 54);
+}
+/* About section styles */
+.about {
+  padding: 50px;
+}
+.about__title {
+  color: rgb(0, 0, 0);
+  font-weight: 600;
+  font-size: 30px;
+  line-height: 40px;
+}
+.about__wrapper {
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: center;
+}
+.about__cards {
+  margin: 20px 0;
+  display: flex;
+  justify-content: space-between;
+  gap: 20px;
+  align-items: center;
+}
+.about__card {
+  text-align: center;
+  gap: 8px;
+}
+.about__text {
+  font-size: 16px;
+  color: rgb(143, 149, 165);
+}
+.about__subtitle {
+  color: rgb(38, 50, 56);
+  font-size: 25px;
+  line-height: 36px;
+  font-weight: 600;
+}
+.about__card--text {
+  font-size: 16px;
+  color: rgb(143, 149, 165);
+}
+/* Pricing section styles */
+.pricing {
+  padding: 50px;
+}
+.pricing__title {
+  color: rgb(0, 0, 0);
+  margin-bottom: 32px;
+  font-weight: 600;
+  text-align: center;
+  font-size: 30px;
+  line-height: 40px;
+}
+.pricing__cards {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+.pricing__card {
+  gap: 20px;
+}
+.pricing__btn {
+  gap: 8px;
+  cursor: pointer;
+  border: none;
+  border-radius: 4px;
+  padding: 6px 24px;
+  transition: all 0.3s linear;
+}
+.pricing__btn:hover {
+  transform: scale(1.05);
+}
+.price {
+  text-align: center;
+  margin-right: 4px;
+  font-size: 18px;
+  line-height: 30px;
+  color: rgb(38, 50, 56);
+}
+.pricing__text {
+  margin: 20px 0;
+  color: rgb(143, 149, 165);
+}
+.pricing__subtitle {
+  color: rgb(0, 0, 0);
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 600;
+}
+/* Contact section styles */
+.contact {
+  padding: 50px;
+}
+.contact__wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.contact__title {
+  font-size: 28px;
+  line-height: 40px;
+  font-weight: 600;
+  color: rgb(0, 0, 0);
+}
+.contact__text {
+  margin: 30px 0;
+  color: rgb(143, 149, 165);
+  font-size: 14px;
+}
+.contact__form {
+  gap: 8px;
+  display: flex;
+  align-items: center;
+}
+.contact__input {
+  border-radius: 8px;
+  padding: 12px 150px;
+  font-size: 16px;
+  line-height: 24px;
+  border: 1px solid gray;
+}
+.contact__btn {
+  cursor: pointer;
+  font-size: 18px;
+  line-height: 28px;
+  padding: 8px 40px;
+  border-radius: 8px;
+  background-color: black;
+  color: white;
+  transition: all 0.3s linear;
+}
+.contact__right {
+  margin: 0px 100px;
+}
+.contact__btn:hover {
+  background-color: rgb(34, 34, 34);
+}
+/* Footer section styles */
+.footer {
+  padding: 30px;
+}
+.footer__wrapper {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.footer__list {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+}
+.footer__link {
+  font-size: 16px;
+  margin-right: 20px;
+  color: rgb(143, 149, 165);
+}
+.footer__line {
+  margin-bottom: 35px;
+}
